@@ -1,6 +1,19 @@
-# Wiki Seite von E Mat Chef
+# Wiki von eMatChef
 
-In dieser Wiki Seite verweist auf weitere öffentliche Informationen rund um E Mat Chef
+Diese Wiki ist nur ein Wegweiser. Die Inhalte liegen an den folgenden Orten.
+
+## Benutzer-Dokumentation
+→ [docs.ematchef.ch](https://docs.ematchef.ch)
+
+## Entwicklung
+Entwicklungsumgebung, Testumgebung, Demo-Zugänge, Test-TOTP, Test-E-Mails:
+→ [docs.ematchef.ch → Anleitung → Entwicklung](https://docs.ematchef.ch/de/entwicklung/testumgebung)
 
 ## Technische Dokumentation
-Eine [technische Dokumentation](https://github.com/eMatChef/eMatChef1/tree/develop/docs) ist im Repository vorhanden.
+Architektur, Domain-Modell, Security, Entwicklungsregeln:
+→ [`docs/` im Hauptrepository](https://github.com/eMatChef/eMatChef1/tree/develop/docs)
+
+## Quellcode
+→ [eMatChef/eMatChef1](https://github.com/eMatChef/eMatChef1)
+
+Die Quellen der Benutzer-Dokumentation: [eMatChef/documentation](https://github.com/eMatChef/documentation)
